@@ -12,6 +12,13 @@ dist
 dist-ssr
 *.local
 
+# Next.js
+.next/
+out/
+
+# PM2 logs
+frontend/logs/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
